@@ -205,19 +205,17 @@ skillpath/
 
 ## Screenshots
 
-Before submitting, run the app against the seeded CognoDB instance and add 2–3 screenshots here showing:
+### Recommendation Dashboard
 
-1. Recommendation dashboard.
-2. Skill-gap panel.
-3. Job detail/search state.
+![SkillPath recommendation dashboard](docs/dashboard.png)
 
-Suggested filenames:
+### Skill-Gap Analysis
 
-```text
-docs/dashboard.png
-docs/skill-gaps.png
-docs/job-detail.png
-```
+![SkillPath skill-gap analysis](docs/skill-gaps.png)
+
+### Job Search and Detail
+
+![SkillPath job detail](docs/job-detail.png)
 
 ## Deployment
 
