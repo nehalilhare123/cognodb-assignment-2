@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f7f8fc"/>
+  <rect x="0" y="0" width="1400" height="76" fill="#ffffff"/>
+  <rect x="55" y="18" width="40" height="40" rx="12" fill="#4f46e5"/>
+  <text x="75" y="45" fill="#fff" font-family="Arial" font-size="20" text-anchor="middle" font-weight="700">S</text>
+  <text x="110" y="39" fill="#172033" font-family="Arial" font-size="18" font-weight="700">SkillPath</text>
+  <text x="110" y="57" fill="#64748b" font-family="Arial" font-size="11">Career exploration through connected data</text>
+  <rect x="1180" y="24" width="165" height="30" rx="15" fill="#eef2ff"/>
+  <text x="1262" y="44" fill="#3b43a8" font-family="Arial" font-size="12" text-anchor="middle" font-weight="700">CognoDB • openCypher</text>
+  <text x="55" y="130" fill="#4f46e5" font-family="Arial" font-size="13" font-weight="700">GRAPH-POWERED JOB DISCOVERY</text>
+  <text x="55" y="180" fill="#0f172a" font-family="Arial" font-size="42" font-weight="700">Find roles by following the</text>
+  <text x="55" y="230" fill="#0f172a" font-family="Arial" font-size="42" font-weight="700">skills that connect you.</text>
+  <text x="55" y="270" fill="#64748b" font-family="Arial" font-size="17">Recommendations use connected people, skills, jobs and companies.</text>
+  <rect x="1000" y="112" width="345" height="155" rx="22" fill="#fff" stroke="#e2e8f0"/>
+  <text x="1025" y="143" fill="#64748b" font-family="Arial" font-size="11" font-weight="700">EXPLORE AS</text>
+  <rect x="1025" y="155" width="295" height="47" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="1040" y="184" fill="#172033" font-family="Arial" font-size="14" font-weight="700">Aarav Mehta — Frontend Developer</text>
+  <text x="1025" y="226" fill="#64748b" font-family="Arial" font-size="12">Uses the selected profile's graph relationships.</text>
+  <g>
+    <rect x="55" y="315" width="410" height="205" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <text x="80" y="352" fill="#172033" font-family="Arial" font-size="18" font-weight="700">Frontend Developer Intern</text>
+    <text x="80" y="378" fill="#4f46e5" font-family="Arial" font-size="13" font-weight="700">Hasten Solutions</text>
+    <rect x="345" y="338" width="90" height="27" rx="13" fill="#ecfdf5"/>
+    <text x="390" y="356" fill="#047857" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">100% match</text>
+    <text x="80" y="410" fill="#64748b" font-family="Arial" font-size="13">Nagpur, Maharashtra · Intern</text>
+    <rect x="80" y="430" width="72" height="26" rx="13" fill="#eef2ff"/><text x="116" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">React</text>
+    <rect x="160" y="430" width="94" height="26" rx="13" fill="#eef2ff"/><text x="207" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">JavaScript</text>
+    <rect x="262" y="430" width="62" height="26" rx="13" fill="#eef2ff"/><text x="293" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">CSS</text>
+    <text x="80" y="490" fill="#94a3b8" font-family="Arial" font-size="11" font-weight="700">Matched: React · JavaScript · CSS · Git</text>
+  </g>
+  <g>
+    <rect x="495" y="315" width="410" height="205" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <text x="520" y="352" fill="#172033" font-family="Arial" font-size="18" font-weight="700">Frontend Engineer</text>
+    <text x="520" y="378" fill="#4f46e5" font-family="Arial" font-size="13" font-weight="700">BrightCart</text>
+    <rect x="785" y="338" width="90" height="27" rx="13" fill="#ecfdf5"/>
+    <text x="830" y="356" fill="#047857" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">75% match</text>
+    <text x="520" y="410" fill="#64748b" font-family="Arial" font-size="13">Mumbai, Maharashtra · Junior</text>
+    <rect x="520" y="430" width="72" height="26" rx="13" fill="#eef2ff"/><text x="556" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">React</text>
+    <rect x="600" y="430" width="100" height="26" rx="13" fill="#eef2ff"/><text x="650" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">TypeScript</text>
+    <rect x="708" y="430" width="60" height="26" rx="13" fill="#eef2ff"/><text x="738" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">Git</text>
+    <text x="520" y="490" fill="#94a3b8" font-family="Arial" font-size="11" font-weight="700">Matched: React · TypeScript · Git</text>
+  </g>
+  <g>
+    <rect x="935" y="315" width="410" height="205" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <text x="960" y="352" fill="#172033" font-family="Arial" font-size="18" font-weight="700">UI Engineer</text>
+    <text x="960" y="378" fill="#4f46e5" font-family="Arial" font-size="13" font-weight="700">PixelForge</text>
+    <rect x="1225" y="338" width="90" height="27" rx="13" fill="#ecfdf5"/>
+    <text x="1270" y="356" fill="#047857" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">75% match</text>
+    <text x="960" y="410" fill="#64748b" font-family="Arial" font-size="13">Pune, Maharashtra · Junior</text>
+    <rect x="960" y="430" width="72" height="26" rx="13" fill="#eef2ff"/><text x="996" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">React</text>
+    <rect x="1040" y="430" width="100" height="26" rx="13" fill="#eef2ff"/><text x="1090" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">TypeScript</text>
+    <rect x="1148" y="430" width="62" height="26" rx="13" fill="#eef2ff"/><text x="1179" y="447" fill="#3b43a8" font-family="Arial" font-size="11" text-anchor="middle" font-weight="700">CSS</text>
+    <text x="960" y="490" fill="#94a3b8" font-family="Arial" font-size="11" font-weight="700">Matched: React · TypeScript · CSS</text>
+  </g>
+  <rect x="55" y="555" width="630" height="270" rx="22" fill="#fff" stroke="#e2e8f0"/>
+  <text x="80" y="592" fill="#172033" font-family="Arial" font-size="18" font-weight="700">Graph skill gaps</text>
+  <text x="80" y="616" fill="#64748b" font-family="Arial" font-size="12">Skills found through people who share a skill with you.</text>
+  <rect x="80" y="640" width="580" height="45" rx="14" fill="#f8fafc"/><text x="100" y="668" fill="#172033" font-family="Arial" font-size="13" font-weight="700">Next.js</text><text x="620" y="668" fill="#64748b" font-family="Arial" font-size="11" text-anchor="end">2 peers</text>
+  <rect x="80" y="695" width="580" height="45" rx="14" fill="#f8fafc"/><text x="100" y="723" fill="#172033" font-family="Arial" font-size="13" font-weight="700">GraphQL</text><text x="620" y="723" fill="#64748b" font-family="Arial" font-size="11" text-anchor="end">2 peers</text>
+  <rect x="80" y="750" width="580" height="45" rx="14" fill="#f8fafc"/><text x="100" y="778" fill="#172033" font-family="Arial" font-size="13" font-weight="700">Figma</text><text x="620" y="778" fill="#64748b" font-family="Arial" font-size="11" text-anchor="end">1 peer</text>
+  <rect x="710" y="555" width="635" height="270" rx="22" fill="#fff" stroke="#e2e8f0"/>
+  <text x="735" y="592" fill="#172033" font-family="Arial" font-size="18" font-weight="700">Explore the job graph</text>
+  <text x="735" y="616" fill="#64748b" font-family="Arial" font-size="12">Search titles, companies, locations and required skills.</text>
+  <rect x="735" y="638" width="475" height="45" rx="12" fill="#f8fafc" stroke="#e2e8f0"/><text x="752" y="666" fill="#94a3b8" font-family="Arial" font-size="13">Try React, TypeScript, Pune…</text>
+  <rect x="1220" y="638" width="95" height="45" rx="12" fill="#0f172a"/><text x="1267" y="666" fill="#fff" font-family="Arial" font-size="13" text-anchor="middle" font-weight="700">Search</text>
+  <rect x="735" y="700" width="580" height="45" rx="12" fill="#f8fafc"/><text x="752" y="728" fill="#172033" font-family="Arial" font-size="13" font-weight="700">Frontend Developer Intern</text><text x="1295" y="728" fill="#94a3b8" font-family="Arial" font-size="11" text-anchor="end">Nagpur</text>
+  <rect x="735" y="755" width="580" height="45" rx="12" fill="#f8fafc"/><text x="752" y="783" fill="#172033" font-family="Arial" font-size="13" font-weight="700">Next.js Developer</text><text x="1295" y="783" fill="#94a3b8" font-family="Arial" font-size="11" text-anchor="end">Remote — India</text>
+</svg>
